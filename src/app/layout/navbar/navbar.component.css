@@ -1,0 +1,45 @@
+.app-navbar{
+  background: rgba(7,17,31,.70);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+}
+
+.brand{
+  display: inline-flex;
+  gap: .55rem;
+  align-items: center;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  color: rgba(255,255,255,.95);
+}
+
+.dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 30% 30%, #22d3ee, #3b82f6);
+  box-shadow: 0 0 0 4px rgba(34,211,238,.10);
+}
+
+.navbar-toggler{
+  border-color: rgba(255,255,255,.16);
+}
+
+.navbar-toggler:focus{
+  box-shadow: 0 0 0 .2rem rgba(34,211,238,.18);
+}
+
+.nav-link{
+  border-radius: 999px;
+  transition: background .15s ease;
+}
+
+.nav-link:hover{
+  background: rgba(255,255,255,.06);
+}
+
+.nav-link.active{
+  background: rgba(34,211,238,.12);
+  border: 1px solid rgba(34,211,238,.20);
+}
+

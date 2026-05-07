@@ -1,0 +1,50 @@
+.headline{
+  letter-spacing: -.03em;
+  line-height: 1.05;
+}
+
+.title{
+  color: rgba(255,255,255,.88);
+  letter-spacing: -.01em;
+}
+
+.kicker{
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.accent{
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.hero-card{
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::before{
+  content: "";
+  position: absolute;
+  inset: -1px;
+  background: radial-gradient(500px 220px at 20% 10%, rgba(34,211,238,.20), transparent 60%),
+              radial-gradient(500px 220px at 90% 0%, rgba(59,130,246,.18), transparent 60%);
+  pointer-events: none;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  position: relative;
+}
+
+.mini{
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+@media (max-width: 575.98px){
+  .grid{
+    grid-template-columns: 1fr;
+  }
+}
+

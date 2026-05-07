@@ -1,0 +1,19 @@
+.skill-chip{
+  display: inline-flex;
+  align-items: center;
+  padding: .45rem .65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.04);
+  color: rgba(255,255,255,.86);
+  font-weight: 600;
+  font-size: .92rem;
+  transition: border-color .15s ease, background .15s ease, transform .15s ease;
+}
+
+.skill-chip:hover{
+  border-color: rgba(34,211,238,.28);
+  background: rgba(34,211,238,.08);
+  transform: translateY(-1px);
+}
+

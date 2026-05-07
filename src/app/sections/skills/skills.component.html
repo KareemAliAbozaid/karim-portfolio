@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="d-flex flex-column flex-lg-row align-items-start justify-content-between gap-3 mb-4">
+    <div>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">A practical stack focused on reliability, performance, and clean delivery.</p>
+    </div>
+  </div>
+
+  <div class="row g-3 g-md-4">
+    @for (g of groups; track g.title) {
+      <div class="col-12 col-md-6">
+        <div class="app-card hover-lift p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-pill"><i [class]="g.icon"></i></span>
+            <div class="h5 mb-0">{{ g.title }}</div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            @for (s of g.items; track s) {
+              <span class="skill-chip">{{ s }}</span>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
+

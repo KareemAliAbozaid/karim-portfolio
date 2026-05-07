@@ -1,0 +1,9 @@
+.about-lead{
+  color: rgba(255,255,255,.90);
+  letter-spacing: -.01em;
+}
+
+ul li{
+  padding: .15rem 0;
+}
+
