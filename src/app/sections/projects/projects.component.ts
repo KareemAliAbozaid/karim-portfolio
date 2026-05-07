@@ -28,7 +28,7 @@ export class ProjectsSectionComponent {
     },
     {
       name: 'SaaS Subscription Management',
-      live: '#',
+      live: 'https://github.com/KareemAliAbozaid/SaaS.SubscriptionManagement',
       highlight: 'Subscription & Billing API',
       description:
         'Subscription management system with authentication, billing, Stripe integration, and webhook processing.',
@@ -44,6 +44,7 @@ export class ProjectsSectionComponent {
 
     {
       name: 'Survey Basket',
+      live: 'https://github.com/KareemAliAbozaid/SurveyBasket',
       highlight: 'Jobs & logging',
       description: 'Survey and polling platform focused on reliability and observability.',
       features: ['Hangfire Jobs', 'Serilog Logging', 'RBAC', 'Memory Cache'],
