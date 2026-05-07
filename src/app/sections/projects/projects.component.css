@@ -1,4 +1,4 @@
-.project{
+.project {
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -6,30 +6,35 @@
   overflow: hidden;
 }
 
-.project::after{
+.project::after {
   content: "";
   position: absolute;
   inset: -1px;
-  background: radial-gradient(520px 260px at 0% 0%, rgba(34,211,238,.12), transparent 55%);
+  background: radial-gradient(520px 260px at 0% 0%, rgba(34, 211, 238, .12), transparent 55%);
   pointer-events: none;
   opacity: .8;
 }
 
-.feature-list{
+.feature-list {
   padding-left: 1.1rem;
-  color: rgba(255,255,255,.82);
+  color: rgba(255, 255, 255, .82);
 }
-.feature-list li{
+
+.feature-list li {
   padding: .15rem 0;
 }
 
-.tech-pill{
+.disabled-link {
+  pointer-events: none;
+  cursor: default;
+}
+
+.tech-pill {
   border-radius: 999px;
   padding: .38rem .6rem;
-  border: 1px solid rgba(255,255,255,.10);
-  background: rgba(255,255,255,.04);
-  color: rgba(255,255,255,.86);
+  border: 1px solid rgba(255, 255, 255, .10);
+  background: rgba(255, 255, 255, .04);
+  color: rgba(255, 255, 255, .86);
   font-weight: 600;
   font-size: .85rem;
 }
-

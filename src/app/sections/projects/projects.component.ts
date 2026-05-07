@@ -52,7 +52,7 @@ export class ProjectsSectionComponent {
     },
     {
       name: 'Store Management System',
-      live: '#',
+
       highlight: 'Work In Progress',
       description:
         'Modern enterprise store management platform built using ABP Framework and Clean Architecture principles.',
