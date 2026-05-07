@@ -29,7 +29,8 @@ export class SkillsSectionComponent {
     {
       title: 'Architecture',
       icon: 'bi bi-diagram-3',
-      items: ['Clean Architecture', 'Onion Architecture', 'DDD Basics', 'SOLID Principles']
+      items: ['Clean Architecture', 'Onion Architecture', 'Domain-Driven Design (DDD)',
+        'ABP Framework', 'SOLID Principles', 'Clean Code']
     },
     {
       title: 'Tools',

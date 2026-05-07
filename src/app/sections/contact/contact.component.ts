@@ -17,7 +17,9 @@ type ContactItem = {
   styleUrls: ['./contact.component.css']
 })
 export class ContactSectionComponent {
+
   readonly contacts: ContactItem[] = [
+
     {
       label: 'Email',
       value: 'karimabozaid487@gmail.com',
@@ -25,13 +27,23 @@ export class ContactSectionComponent {
       icon: 'bi bi-envelope',
       external: false
     },
+
+    // {
+    //   label: 'Phone',
+    //   value: '+966596283002',
+    //   href: 'tel:+966596283002',
+    //   icon: 'bi bi-telephone',
+    //   external: false
+    // },
+
     {
-      label: 'Phone',
-      value: '+966596283002',
-      href: 'tel:+966596283002',
-      icon: 'bi bi-telephone',
-      external: false
+      label: 'WhatsApp',
+      value: 'Chat on WhatsApp',
+      href: 'https://wa.me/966596283002',
+      icon: 'bi bi-whatsapp',
+      external: true
     },
+
     {
       label: 'GitHub',
       value: 'github.com/KareemAliAbozaid',
@@ -39,6 +51,7 @@ export class ContactSectionComponent {
       icon: 'bi bi-github',
       external: true
     },
+
     {
       label: 'LinkedIn',
       value: 'linkedin.com/in/kareem-abozaid-a9089324b/',
@@ -46,6 +59,6 @@ export class ContactSectionComponent {
       icon: 'bi bi-linkedin',
       external: true
     }
+
   ];
 }
-

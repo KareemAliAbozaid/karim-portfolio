@@ -7,6 +7,7 @@ type Project = {
   features: string[];
   tech: string[];
   highlight?: string;
+  live?: string;
 };
 
 @Component({
@@ -19,25 +20,55 @@ type Project = {
 export class ProjectsSectionComponent {
   readonly projects: Project[] = [
     {
-      name: 'RentSaaS Platform',
+      name: 'RentSaaS Platform', live: 'https://www.rentsaas.com',
       highlight: 'Multi-tenant SaaS',
       description: 'Multi-tenant property management SaaS platform with automated rent processing.',
       features: ['Lease Management', 'Stripe Integration', 'Payment Automation', 'Background Services', 'Role-Based Authorization'],
-      tech: ['ASP.NET Core', 'Angular', 'SQL Server', 'Stripe', 'JWT']
+      tech: ['ASP.NET Core', 'Angular', 'SQL Server', 'Stripe', 'JWT', 'Angular']
     },
     {
-      name: 'Souqna E-Commerce',
-      highlight: 'E-commerce',
-      description: 'Full-stack e-commerce system with high performance and modern payments.',
-      features: ['Redis Caching', 'Stripe Payments', 'Product Management', 'Order Processing'],
-      tech: ['ASP.NET Core', 'Angular', 'SQL Server', 'Redis', 'Stripe']
+      name: 'SaaS Subscription Management',
+      live: '#',
+      highlight: 'Subscription & Billing API',
+      description:
+        'Subscription management system with authentication, billing, Stripe integration, and webhook processing.',
+      features: [
+        'JWT Authentication',
+        'Subscription Billing',
+        'Stripe Integration',
+        'Webhook Handling',
+        'Plan Management'
+      ],
+      tech: ['ASP.NET Core', 'SQL Server', 'Stripe', 'JWT', 'Swagger']
     },
+
     {
       name: 'Survey Basket',
       highlight: 'Jobs & logging',
       description: 'Survey and polling platform focused on reliability and observability.',
       features: ['Hangfire Jobs', 'Serilog Logging', 'RBAC', 'Memory Cache'],
       tech: ['ASP.NET Web API', 'Angular', 'SQL Server', 'Hangfire', 'Serilog']
+    },
+    {
+      name: 'Store Management System',
+      live: '#',
+      highlight: 'Work In Progress',
+      description:
+        'Modern enterprise store management platform built using ABP Framework and Clean Architecture principles.',
+      features: [
+        'Inventory Management',
+        'Order Tracking',
+        'Authentication & Authorization',
+        'Dashboard Analytics',
+        'Multi-Tenancy',
+        'Role Management'
+      ],
+      tech: [
+        'ASP.NET Core',
+        'Angular',
+        'SQL Server',
+        'ABP Framework'
+      ]
     }
   ];
 }
